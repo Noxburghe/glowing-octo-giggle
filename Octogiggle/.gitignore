@@ -3,7 +3,9 @@
 # Get latest from https://github.com/github/gitignore/blob/main/Unity.gitignore
 
 # Added manually to gitignore
-/[Aa]ssets/[Ww]illow[Bb]ox[Aa]rt/
+/[Aa]ssets/97_[Ww]illow[Bb]ox[Aa]rt/
+/[Aa]ssets/[Ii]mported/
+/[Aa]ssets/Imported.meta
 
 #
 .utmp/
@@ -16,9 +18,7 @@
 /[Uu]ser[Ss]ettings/
 *.log
 
-# added manually to gitignore
-/[Aa]ssets/[Ii]mported/
-/[Aa]ssets/Imported.meta
+
 # MemoryCaptures can get excessive in size.
 # They also could contain extremely sensitive data
 /[Mm]emoryCaptures/
